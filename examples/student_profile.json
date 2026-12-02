@@ -1,0 +1,45 @@
+{
+  "name": "Alex Rivera",
+  "email": "alex.rivera@example.edu",
+  "affiliation": "State University",
+  "degree_level": "Undergraduate (Junior, Computer Science)",
+  "target_role": "Summer Research Assistant",
+  "availability": "Summer 2027 (full-time, 10-12 weeks)",
+  "research_interests": [
+    "robot manipulation",
+    "sim-to-real transfer",
+    "reinforcement learning",
+    "tactile sensing"
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "MuJoCo",
+    "ROS 2",
+    "C++",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "title": "Sim-to-Real Grasp Policy for Deformable Objects",
+      "description": "Trained a domain-randomized PPO policy in MuJoCo achieving 82% zero-shot grasp transfer on a 7-DoF arm."
+    },
+    {
+      "title": "Lightweight Tactile Sensor Calibration Toolkit",
+      "description": "Built open-source ROS 2 + PyTorch calibration nodes for optical tactile sensors under variable lighting."
+    }
+  ],
+  "publications": [],
+  "target_institutions": [
+    "Stanford University",
+    "Massachusetts Institute of Technology",
+    "Carnegie Mellon University",
+    "University of California, Berkeley"
+  ],
+  "target_countries": ["US", "CA", "CH"],
+  "links": {
+    "GitHub": "https://github.com/alexrivera-example",
+    "Portfolio": "https://alexrivera.example.edu"
+  },
+  "cv_summary": "CS undergraduate focused on robot manipulation, simulation-to-reality transfer, and reproducible PyTorch codebases."
+}

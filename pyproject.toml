@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autolabmatch"
+version = "0.1.0"
+description = "Open-source academic research lab discovery, paper matching, and grounded cold-email outreach toolkit."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "AutoLabMatch Contributors" }
+]
+keywords = [
+    "academia",
+    "research",
+    "phd",
+    "undergraduate-research",
+    "openalex",
+    "semantic-scholar",
+    "arxiv",
+    "cold-email",
+    "ai-agents",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering",
+]
+# Zero mandatory runtime dependencies: works out of the box on Python 3.10+
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4.0.0"]
+rich = ["rich>=13.0.0"]
+dev = ["pytest>=8.0.0"]
+all = ["pypdf>=4.0.0", "rich>=13.0.0"]
+
+[project.scripts]
+autolabmatch = "autolabmatch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

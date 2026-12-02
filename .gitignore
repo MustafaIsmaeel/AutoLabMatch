@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# AutoLabMatch workspace outputs (keep user data & drafts private)
+.autolabmatch_cache/
+workspace/
+drafts/
+outreach_tracker.json
+outreach_tracker.csv
+outreach_tracker.xlsx
+discovered_labs.json
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
